@@ -7,7 +7,7 @@
 
 ## 🚀 **لینک طلایی کانفیگ:**
 ```
-https://raw.githubusercontent.com/jafarm83/ConfigV2Ray/main/jafar.txt
+https://raw.githubusercontent.com/jafarm83/ConfigV2Ray/refs/heads/main/jafar.txt
 ```
 
 **کپی → وارد کلاینت کن → وصل شو**
