@@ -1,14 +1,13 @@
-#profile-title: JafarVPN V20 | 7 verified nodes
+#profile-title: JafarVPN V20 | 6 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-04 18:07:14 +0330
+#updated-at: 2026-12-04 20:07:36 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=7; published=7; avg-score=62.56
+#cycle-stats: tested=60; passed=6; published=6; avg-score=71.78
 
-vless://64c05afc-ce81-4ba0-b697-afa04da1427e@195.72.166.251:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.lloydsbankinggroup.com&fp=firefox&pbk=RKDT6fVgcZS8Qfzhv5rbeHRIflA3UTKD_HNLJyOoUwk&sid=25349b36802f&type=tcp&headerType=none#01%20%7C%20VLESS%20%7C%20467ms%20%7C%20J14ms%20%7C%20Q88.8%20%7C%20Xray
-vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=mother-earth.fyi&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=tcp&headerType=none#02%20%7C%20VLESS%20%7C%20421ms%20%7C%20J465ms%20%7C%20Q80.9%20%7C%20Xray
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.35:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&headerType=&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#03%20%7C%20VLESS%20%7C%20856ms%20%7C%20J149ms%20%7C%20Q77.0%20%7C%20Xray
-vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.158.198.2:443?encryption=none&security=tls&sni=dkfsoyk9ju2as.cloudfront.net&fp=chrome&type=ws&path=%2F#04%20%7C%20VLESS%20%7C%202244ms%20%7C%20J22ms%20%7C%20Q64.6%20%7C%20Xray
-vless://3af3f8f0-569f-4dd3-be99-2ef4bfe7867c@185.134.203.106:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api.vk.me&fp=chrome&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&type=tcp&headerType=none#05%20%7C%20VLESS%20%7C%202341ms%20%7C%20J318ms%20%7C%20Q58.6%20%7C%20Xray
-vless://213224a4-6cd1-b7f4-8bbc-4f50e5ed847b@13.140.74.242:443?encryption=none&security=tls&sni=xray-ikmqcro3-rapid-river-6.cloady.io&fp=chrome&type=ws&path=%2Fc54a815e676d9acc#06%20%7C%20VLESS%20%7C%201920ms%20%7C%20J602ms%20%7C%20Q38.0%20%7C%20Xray
-vless://b432a23a-acff-425c-bf69-70480cd6ed09@a58n97qm.newdomain.pro:443?security=reality&encryption=none&pbk=EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=noda2.worldfly.io&sid=24bdc58c105351b9#07%20%7C%20VLESS%20%7C%204001ms%20%7C%20J3406ms%20%7C%20Q30.0%20%7C%20Xray
+vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=mother-earth.fyi&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=tcp&headerType=none#01%20%7C%20VLESS%20%7C%20383ms%20%7C%20J10ms%20%7C%20Q90.9%20%7C%20Xray
+vless://9412d680-6db4-436c-ba67-13eae8fb609b@87.58.203.36:8443?security=reality&encryption=none&pbk=FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=nl8.zelviroi.org&sid=7da3ba09a037e956#02%20%7C%20VLESS%20%7C%20396ms%20%7C%20J27ms%20%7C%20Q90.2%20%7C%20Xray
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?alpn=h2&flow=xtls-rprx-vision&security=tls&sni=api-v1-6b10251e.vmagnum.win&fp=ios#03%20%7C%20VLESS%20%7C%20646ms%20%7C%20J297ms%20%7C%20Q79.0%20%7C%20Xray
+vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&sid=1b430b2d&type=tcp&headerType=none#04%20%7C%20VLESS%20%7C%20504ms%20%7C%20J1167ms%20%7C%20Q68.2%20%7C%20Xray
+vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.158.198.2:443?encryption=none&security=tls&sni=dkfsoyk9ju2as.cloudfront.net&fp=chrome&type=ws&path=%2F#05%20%7C%20VLESS%20%7C%202292ms%20%7C%20J73ms%20%7C%20Q63.5%20%7C%20Xray
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@62.106.75.37:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=unsafe&type=ws&path=%2Ftyxyws#06%20%7C%20VLESS%20%7C%203803ms%20%7C%20J558ms%20%7C%20Q38.8%20%7C%20Xray
