@@ -1,15 +1,12 @@
-#profile-title: JafarVPN V20 | 8 verified nodes
+#profile-title: JafarVPN V20 | 5 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-04 08:05:44 +0330
+#updated-at: 2026-12-04 10:06:51 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=8; published=8; avg-score=74.97
+#cycle-stats: tested=60; passed=5; published=5; avg-score=52.34
 
-vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@tajomk.co.uk:2083?encryption=none&flow=xtls-rprx-vision&security=reality&sni=tajomk.co.uk&fp=chrome&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&sid=8f1672adae6b9a11&type=tcp&headerType=none#01%20%7C%20VLESS%20%7C%20534ms%20%7C%20J61ms%20%7C%20Q86.3%20%7C%20Xray
-vless://edb50d20-2d3e-4c1e-8a75-a17168a89aa5@145.223.68.58:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg&sid=a44ff7d2e80213c2&type=tcp&headerType=none#02%20%7C%20VLESS%20%7C%20593ms%20%7C%20J47ms%20%7C%20Q85.2%20%7C%20Xray
-vless://4b1f802a-1004-4ab1-8f8a-a44c0cb70f87@202.61.246.28:443?security=reality&encryption=none&pbk=rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=d7f53772804d2cd0#03%20%7C%20VLESS%20%7C%20430ms%20%7C%20J276ms%20%7C%20Q84.5%20%7C%20Xray
-trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?security=tls&sni=a7x2a06a22.boredgamings.xyz&type=tcp&headerType=none#04%20%7C%20TROJAN%20%7C%20936ms%20%7C%20J12ms%20%7C%20Q77.9%20%7C%20Xray
-vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg&sid=d5f348390b201e86&type=tcp&headerType=none#05%20%7C%20VLESS%20%7C%20907ms%20%7C%20J112ms%20%7C%20Q76.6%20%7C%20Xray
-vless://8892e34a-339b-4526-b88d-cf68c516231c@152.70.58.201:443?security=reality&encryption=none&pbk=Hg_ivwbClYmR-SEHdoGgq4yEk6ltbjS5c4yiQRa4_28&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.nvidia.com&sid=52c723e0fad49689#06%20%7C%20VLESS%20%7C%20548ms%20%7C%20J2266ms%20%7C%20Q67.2%20%7C%20Xray
-vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@213.111.177.107:443?encryption=none&security=tls&sni=vlso5.1d.mom&fp=chrome&type=ws&host=vlso5.1d.mom&path=%2F#07%20%7C%20VLESS%20%7C%20953ms%20%7C%20J42ms%20%7C%20Q61.9%20%7C%20Xray
-vless://4201786b-d99b-4147-a5f0-20d47acddb81@132.243.163.125:443?security=reality&encryption=none&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=4935e4t.de25.h1clayd.click&sid=6976d670818644cc#08%20%7C%20VLESS%20%7C%20864ms%20%7C%20J985ms%20%7C%20Q60.1%20%7C%20Xray
+vless://9346a2f7-193d-4a9f-a64a-2386f530068e@192.255.149.219:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk&sid=96c3071ad2ae0e73&type=tcp&headerType=none#01%20%7C%20VLESS%20%7C%20929ms%20%7C%20J41ms%20%7C%20Q77.5%20%7C%20Xray
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@153.56.230.6:443?encryption=none&security=reality&sni=0592efg.us8.h1clayd.click&fp=edge&pbk=cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk&sid=bd8f712209a9c283&type=grpc&authority=&serviceName=99f2107b03f8&mode=gun#02%20%7C%20VLESS%20%7C%20999ms%20%7C%20J2860ms%20%7C%20Q56.7%20%7C%20Xray
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@13.141.36.121:443?encryption=none&security=reality&sni=bdc5a0t.lt1.h1clayd.click&fp=chrome&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&type=tcp&headerType=none#03%20%7C%20VLESS%20%7C%203921ms%20%7C%20J784ms%20%7C%20Q49.3%20%7C%20Xray
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@62.106.75.37:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=unsafe&type=ws&path=%2Ftyxyws#04%20%7C%20VLESS%20%7C%202627ms%20%7C%20J840ms%20%7C%20Q48.2%20%7C%20Xray
+vless://00000000-0000-0001-0000-000000000000@176.114.83.135:443?encryption=none&security=tls&sni=hhilnutrflfrukmlno.fcloudservices.site&type=tcp&headerType=none#05%20%7C%20VLESS%20%7C%202922ms%20%7C%20J2484ms%20%7C%20Q30.0%20%7C%20Xray
