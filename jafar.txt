@@ -1,13 +1,14 @@
-#profile-title: JafarVPN V20 | 6 verified nodes
+#profile-title: JafarVPN V20 | 7 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-04 16:06:15 +0330
+#updated-at: 2026-12-04 18:07:14 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=6; published=6; avg-score=64.16
+#cycle-stats: tested=60; passed=7; published=7; avg-score=62.56
 
-vless://d321f7ae-eb2d-493e-b8fe-0d72bf37a326@204.168.184.38:8443?security=reality&encryption=none&pbk=4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=ads.x5.ru&sid=af6bd9c40ec3b19b#01%20%7C%20VLESS%20%7C%20465ms%20%7C%20J4ms%20%7C%20Q89.1%20%7C%20Xray
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.163:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&host=/?Telegram---mehrosaboran&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#02%20%7C%20VLESS%20%7C%20878ms%20%7C%20J85ms%20%7C%20Q77.8%20%7C%20Xray
-vless://07a4351f-f5c8-4739-b70a-f76c08c9c9a0@38.145.220.193:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY&sid=446efed1ff571486&type=tcp&headerType=none#03%20%7C%20VLESS%20%7C%20947ms%20%7C%20J94ms%20%7C%20Q76.0%20%7C%20Xray
-vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?alpn=h2&encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=api-v1-6b10251e.vmagnum.win&type=tcp#04%20%7C%20VLESS%20%7C%20949ms%20%7C%20J1551ms%20%7C%20Q57.9%20%7C%20Xray
-vless://85efb161-05b3-4329-a061-4a9acf11cd0c@145.249.109.248:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=mcsp.67resserv67.info&fp=chrome&pbk=gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4&sid=29455a3a790acbd0&type=tcp&headerType=none#05%20%7C%20VLESS%20%7C%203285ms%20%7C%20J59ms%20%7C%20Q48.8%20%7C%20Xray
-vless://4b1f802a-1004-4ab1-8f8a-a44c0cb70f87@202.61.246.28:443?security=reality&encryption=none&pbk=rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=d7f53772804d2cd0#06%20%7C%20VLESS%20%7C%202339ms%20%7C%20J732ms%20%7C%20Q35.4%20%7C%20Xray
+vless://64c05afc-ce81-4ba0-b697-afa04da1427e@195.72.166.251:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.lloydsbankinggroup.com&fp=firefox&pbk=RKDT6fVgcZS8Qfzhv5rbeHRIflA3UTKD_HNLJyOoUwk&sid=25349b36802f&type=tcp&headerType=none#01%20%7C%20VLESS%20%7C%20467ms%20%7C%20J14ms%20%7C%20Q88.8%20%7C%20Xray
+vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=mother-earth.fyi&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=tcp&headerType=none#02%20%7C%20VLESS%20%7C%20421ms%20%7C%20J465ms%20%7C%20Q80.9%20%7C%20Xray
+vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.35:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&headerType=&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#03%20%7C%20VLESS%20%7C%20856ms%20%7C%20J149ms%20%7C%20Q77.0%20%7C%20Xray
+vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.158.198.2:443?encryption=none&security=tls&sni=dkfsoyk9ju2as.cloudfront.net&fp=chrome&type=ws&path=%2F#04%20%7C%20VLESS%20%7C%202244ms%20%7C%20J22ms%20%7C%20Q64.6%20%7C%20Xray
+vless://3af3f8f0-569f-4dd3-be99-2ef4bfe7867c@185.134.203.106:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api.vk.me&fp=chrome&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&type=tcp&headerType=none#05%20%7C%20VLESS%20%7C%202341ms%20%7C%20J318ms%20%7C%20Q58.6%20%7C%20Xray
+vless://213224a4-6cd1-b7f4-8bbc-4f50e5ed847b@13.140.74.242:443?encryption=none&security=tls&sni=xray-ikmqcro3-rapid-river-6.cloady.io&fp=chrome&type=ws&path=%2Fc54a815e676d9acc#06%20%7C%20VLESS%20%7C%201920ms%20%7C%20J602ms%20%7C%20Q38.0%20%7C%20Xray
+vless://b432a23a-acff-425c-bf69-70480cd6ed09@a58n97qm.newdomain.pro:443?security=reality&encryption=none&pbk=EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=noda2.worldfly.io&sid=24bdc58c105351b9#07%20%7C%20VLESS%20%7C%204001ms%20%7C%20J3406ms%20%7C%20Q30.0%20%7C%20Xray
