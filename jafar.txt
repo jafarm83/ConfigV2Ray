@@ -1,13 +1,15 @@
-#profile-title: JafarVPN V20 | 6 verified nodes
+#profile-title: JafarVPN V20 | 8 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-05 18:06:40 +0330
+#updated-at: 2026-12-05 20:06:29 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=6; published=6; avg-score=71.63
+#cycle-stats: tested=60; passed=8; published=8; avg-score=70.66
 
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@194.122.84.180:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=fr3.starmy.store&fp=chrome&pbk=7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0&sid=ee91aef543760cea&spx=/#01%20%7C%20VLESS%20%7C%20557ms%20%7C%20J71ms%20%7C%20Q85.6%20%7C%20Xray
-vless://330d23e4-cdc4-426d-be7a-1e7e307337ad@82.202.177.182:443?security=reality&encryption=none&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=smart-api02.burevestnik.io#02%20%7C%20VLESS%20%7C%20826ms%20%7C%20J84ms%20%7C%20Q79.0%20%7C%20Xray
-vless://a9c9efca-446f-4802-a63a-a1f991111d4e@136.148.77.240:443?type=tcp&security=reality&sni=45.kiska.lol&fp=firefox&flow=xtls-rprx-vision&pbk=0_FWbcTe6tvBuSZ7_7PrMaNmg44a8VxYRXPKjZuERwQ&sid=a150dff4#03%20%7C%20VLESS%20%7C%20841ms%20%7C%20J70ms%20%7C%20Q79.0%20%7C%20Xray
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.74:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#04%20%7C%20VLESS%20%7C%20847ms%20%7C%20J172ms%20%7C%20Q76.8%20%7C%20Xray
-vmess://eyJ2IjoiMiIsInBzIjoiMDUgfCBWTUVTUyB8IDE1NjZtcyB8IEozMW1zIHwgUTY0LjQgfCBYcmF5IiwiYWRkIjoiVVMwMzIwMTcuc3NncmVlbi5vcmciLCJwb3J0IjoiNDQzIiwidHlwZSI6Im5vbmUiLCJpZCI6IjVkNDNkM2NjLTA0NGYtNDQ4Yy1iNTcwLTYxODE5M2IxN2M5NiIsImFpZCI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvd2VzIiwiaG9zdCI6IlVTMDMyMDE3LnNzZ3JlZW4ub3JnIiwidGxzIjoidGxzIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=
-vless://26843758-24de-4f76-b5d0-624038e353c4@153.52.85.198:443?security=reality&encryption=none&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&headerType=none&type=tcp&sni=15d7fft.nl11.h1clayd.click&sid=c71118d9399fb8c2#06%20%7C%20VLESS%20%7C%201653ms%20%7C%20J1631ms%20%7C%20Q45.0%20%7C%20Xray
+vless://9e42c913-9d18-46ba-8017-93bcd6fce6c2@152.53.182.222:8443?security=reality&encryption=none&pbk=KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.github.com&sid=10e6b484e4ec#01%20%7C%20VLESS%20%7C%20394ms%20%7C%20J8ms%20%7C%20Q90.7%20%7C%20Xray
+vless://31d62843-5a20-4a27-8555-914f643f7773@87.239.135.46:443?flow=xtls-rprx-vision&security=tls&sni=pl2.xt-game.top&alpn=h2,http/1.1&fp=firefox#02%20%7C%20VLESS%20%7C%20454ms%20%7C%20J16ms%20%7C%20Q89.1%20%7C%20Xray
+vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http/1.1&encryption=none&host=farsnewsir.pages.dev&fp=unsafe&type=ws&allowInsecure=0&sni=farsnewsir.pages.dev#03%20%7C%20VLESS%20%7C%20513ms%20%7C%20J48ms%20%7C%20Q87.1%20%7C%20Xray
+vless://dfcaf0b8-9391-4707-bc39-27f9f0ddc93b@ger1.nihaoschool.space:443?security=reality&encryption=none&pbk=0ssZDsKMewnItIntcbR0UAMhNlLWevalGX9t8QlLiic&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cavestory.one&sid=813ff385cdf4#04%20%7C%20VLESS%20%7C%20777ms%20%7C%20J245ms%20%7C%20Q77.0%20%7C%20Xray
+vless://7dff1be7-b930-0001-a8ad-dc7850168215@136.148.83.69:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=szqbx-ru-77dc.my-fade.cloud#05%20%7C%20VLESS%20%7C%20707ms%20%7C%20J177ms%20%7C%20Q65.0%20%7C%20Xray
+vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@150.241.75.79:443?security=reality&encryption=none&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&host=latvia-1.shared-download.vip&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=latvia-1.shared-download.vip&sid=6ba85179e30d4fc2#06%20%7C%20VLESS%20%7C%201053ms%20%7C%20J740ms%20%7C%20Q60.6%20%7C%20Xray
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@153.56.230.6:443?encryption=none&security=reality&sni=0592efg.us8.h1clayd.click&fp=edge&pbk=cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk&sid=bd8f712209a9c283&type=grpc&authority=&serviceName=99f2107b03f8&mode=gun#07%20%7C%20VLESS%20%7C%20999ms%20%7C%20J1253ms%20%7C%20Q56.7%20%7C%20Xray
+vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?encryption=none&security=tls&sni=matrix.phonicsindia.mobi&fp=chrome&type=ws&path=%2F#08%20%7C%20VLESS%20%7C%202865ms%20%7C%20J538ms%20%7C%20Q39.2%20%7C%20Xray
