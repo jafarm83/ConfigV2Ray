@@ -1,11 +1,13 @@
-#profile-title: JafarVPN V20 | 4 verified nodes
+#profile-title: JafarVPN V20 | 6 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-06 16:06:51 +0330
+#updated-at: 2026-12-06 18:07:16 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=4; published=4; avg-score=55.77
+#cycle-stats: tested=60; passed=6; published=6; avg-score=56.65
 
-vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af#01%20%7C%20VLESS%20%7C%20486ms%20%7C%20J129ms%20%7C%20Q71.1%20%7C%20Xray
-vless://aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6@38.207.136.179:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=safari&pbk=qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co&sid=e60808a5876b245d&type=tcp&headerType=none#02%20%7C%20VLESS%20%7C%201454ms%20%7C%20J204ms%20%7C%20Q62.0%20%7C%20Xray
-vless://ccfeb51c-4d82-498c-a35a-d5681e2e17ef@212.115.55.88:8443?encryption=none&security=tls&sni=lesnoy-cherdak.duckdns.org&type=grpc&authority=&serviceName=vless-grpc-reality&mode=gun#03%20%7C%20VLESS%20%7C%202436ms%20%7C%20J1344ms%20%7C%20Q45.0%20%7C%20Xray
-vless://4201786b-d99b-4147-a5f0-20d47acddb81@132.243.163.125:443?security=reality&encryption=none&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=4935e4t.de25.h1clayd.click&sid=6976d670818644cc#04%20%7C%20VLESS%20%7C%202445ms%20%7C%20J1301ms%20%7C%20Q45.0%20%7C%20Xray
+vless://8892e34a-339b-4526-b88d-cf68c516231c@152.70.58.201:443?security=reality&encryption=none&pbk=Hg_ivwbClYmR-SEHdoGgq4yEk6ltbjS5c4yiQRa4_28&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.nvidia.com&sid=52c723e0fad49689#01%20%7C%20VLESS%20%7C%20466ms%20%7C%20J83ms%20%7C%20Q87.5%20%7C%20Xray
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b10251e.vmagnum.win#02%20%7C%20VLESS%20%7C%201152ms%20%7C%20J76ms%20%7C%20Q71.6%20%7C%20Xray
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@196.242.3.9:443?encryption=none&fp=chrome&headerType=none&path=%2F&pbk=9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w&security=reality&sid=81aa48dc17a132ee&sni=c12d96t.es7.h1clayd.click&type=tcp#03%20%7C%20VLESS%20%7C%201627ms%20%7C%20J482ms%20%7C%20Q55.4%20%7C%20Xray
+vless://00000000-0000-0001-0000-000000000000@176.114.83.145:443?encryption=none&security=tls&sni=pahocvqbxnqezrxqgy.fcloudservices.site&type=tcp&headerType=none#04%20%7C%20VLESS%20%7C%20984ms%20%7C%20J580ms%20%7C%20Q50.4%20%7C%20Xray
+vless://8bc569d4-ecad-4e0a-adda-4aabf731e1b0@147.45.210.139:443?encryption=none&security=reality&sni=dl-cdn.alpinelinux.org&pbk=wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28&type=tcp&headerType=none#05%20%7C%20VLESS%20%7C%202606ms%20%7C%20J3582ms%20%7C%20Q45.0%20%7C%20Xray
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@196.196.148.229:443?&security=reality&pbk=Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg&sid=755b0495328ac861&fp=firefox&sni=c3c488t.de27.hopnode.icu&type=tcp&headerType=none&host=c3c488t.de27.hopnode.icu&path=%2F#06%20%7C%20VLESS%20%7C%201727ms%20%7C%20J1081ms%20%7C%20Q30.0%20%7C%20Xray
