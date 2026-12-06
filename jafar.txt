@@ -1,11 +1,11 @@
 #profile-title: JafarVPN V20 | 4 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-06 14:06:55 +0330
+#updated-at: 2026-12-06 16:06:51 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=4; published=4; avg-score=62.5
+#cycle-stats: tested=60; passed=4; published=4; avg-score=55.77
 
-vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#01%20%7C%20VLESS%20%7C%20333ms%20%7C%20J5ms%20%7C%20Q77.1%20%7C%20Xray
-vless://eaeb11df-db7e-48e1-8083-2f8550cca695@uk5c.0a0.uk:443?security=reality&encryption=none&pbk=VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=4a1fc9b79d8314d4#02%20%7C%20VLESS%20%7C%20518ms%20%7C%20J20ms%20%7C%20Q72.5%20%7C%20Xray
-vless://0ef68b29-266e-4e0a-b935-eaa02975a439@31.56.18.99:443?security=reality&encryption=none&pbk=RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=play.cloudconsole.ru&sid=d16188300cd57a53#03%20%7C%20VLESS%20%7C%201056ms%20%7C%20J1344ms%20%7C%20Q55.4%20%7C%20Xray
-vless://47525ee4-b128-444a-bcc6-95917b5e2053@cdn.crackerbinam.org:2083?&security=tls&fp=chrome&alpn=http%2F1.1&sni=cdn.crackerbinam.org&type=ws&headerType=none&host=cdn.crackerbinam.org&path=%2Fconnect-a7b2#04%20%7C%20VLESS%20%7C%201696ms%20%7C%20J1020ms%20%7C%20Q45.0%20%7C%20Xray
+vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af#01%20%7C%20VLESS%20%7C%20486ms%20%7C%20J129ms%20%7C%20Q71.1%20%7C%20Xray
+vless://aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6@38.207.136.179:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=safari&pbk=qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co&sid=e60808a5876b245d&type=tcp&headerType=none#02%20%7C%20VLESS%20%7C%201454ms%20%7C%20J204ms%20%7C%20Q62.0%20%7C%20Xray
+vless://ccfeb51c-4d82-498c-a35a-d5681e2e17ef@212.115.55.88:8443?encryption=none&security=tls&sni=lesnoy-cherdak.duckdns.org&type=grpc&authority=&serviceName=vless-grpc-reality&mode=gun#03%20%7C%20VLESS%20%7C%202436ms%20%7C%20J1344ms%20%7C%20Q45.0%20%7C%20Xray
+vless://4201786b-d99b-4147-a5f0-20d47acddb81@132.243.163.125:443?security=reality&encryption=none&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=4935e4t.de25.h1clayd.click&sid=6976d670818644cc#04%20%7C%20VLESS%20%7C%202445ms%20%7C%20J1301ms%20%7C%20Q45.0%20%7C%20Xray
