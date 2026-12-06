@@ -1,15 +1,11 @@
-#profile-title: JafarVPN V20 | 8 verified nodes
+#profile-title: JafarVPN V20 | 4 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-06 04:05:39 +0330
+#updated-at: 2026-12-06 06:06:01 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=8; published=8; avg-score=68.15
+#cycle-stats: tested=60; passed=4; published=4; avg-score=63.54
 
-vless://554c6aaa-2265-4fe4-be51-f2d3b32b4250@direct.newsportal.click:8443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=max.ru&pbk=eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI&sid=10e8df4315515493#01%20%7C%20VLESS%20%7C%20484ms%20%7C%20J7ms%20%7C%20Q88.6%20%7C%20Xray
-trojan://dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w@31.77.138.33:443?security=tls&sni=fl.global-cdn.org&fp=firefox&alpn=h2&type=grpc&authority=&serviceName=ajv&mode=gun#02%20%7C%20TROJAN%20%7C%20273ms%20%7C%20J332ms%20%7C%20Q87.0%20%7C%20Xray
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@165.22.87.79:443?allowInsecure=1&sni=0o3vr2n5k2.bpuk2026.top&type=ws&host=0o3vr2n5k2.bpuk2026.top&path=/images#03%20%7C%20TROJAN%20%7C%20591ms%20%7C%20J6ms%20%7C%20Q86.1%20%7C%20Xray
-vless://a9c9efca-446f-4802-a63a-a1f991111d4e@136.148.77.240:443?security=reality&encryption=none&pbk=0_FWbcTe6tvBuSZ7_7PrMaNmg44a8VxYRXPKjZuERwQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=45.kiska.lol&sid=a150dff4#04%20%7C%20VLESS%20%7C%20805ms%20%7C%20J19ms%20%7C%20Q80.8%20%7C%20Xray
-vless://2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60@179.254.94.184:443?security=reality&encryption=none&pbk=q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=e6052385636f0700#05%20%7C%20VLESS%20%7C%201326ms%20%7C%20J255ms%20%7C%20Q64.0%20%7C%20Xray
-vless://7858b795-6585-4b85-974b-2130209d16a8@se1.jp.fastline0927.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.hhgaa.cc&fp=chrome&pbk=owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE&sid=c5967a84c78d02d3&type=tcp&headerType=none#06%20%7C%20VLESS%20%7C%201253ms%20%7C%20J8ms%20%7C%20Q55.6%20%7C%20Xray
-vless://4201786b-d99b-4147-a5f0-20d47acddb81@196.196.149.18:443?&security=reality&flow=xtls-rprx-vision&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw&sid=6976d670818644cc&fp=chrome&sni=4935e4t.de25.h1clayd.click&type=tcp&headerType=none&host=4935e4t.de25.h1clayd.click&path=%2F#07%20%7C%20VLESS%20%7C%201152ms%20%7C%20J2060ms%20%7C%20Q53.1%20%7C%20Xray
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@45.192.200.133:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#08%20%7C%20TROJAN%20%7C%203754ms%20%7C%20J998ms%20%7C%20Q30.0%20%7C%20Xray
+vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&security=reality&sni=www.cloudflare.com&type=tcp#01%20%7C%20VLESS%20%7C%20795ms%20%7C%20J8ms%20%7C%20Q81.3%20%7C%20Xray
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@43651efe.cf.877774.xyz:443?allowInsecure=1&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&host=hkk-2-8hhh.ccc3cosmo.top&path=/images#02%20%7C%20TROJAN%20%7C%201531ms%20%7C%20J26ms%20%7C%20Q64.5%20%7C%20Xray
+vless://a5ab68e6-705d-4df6-af68-a6968d11f0bb@179.254.166.7:443?sni=slotsecondary.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=chrome&security=tls#03%20%7C%20VLESS%20%7C%20712ms%20%7C%20J1093ms%20%7C%20Q63.4%20%7C%20Xray
+vless://7858b795-6585-4b85-974b-2130209d16a8@se1.jp.fastline0927.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.hhgaa.cc&fp=chrome&pbk=owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE&sid=c5967a84c78d02d3&type=tcp&headerType=none#04%20%7C%20VLESS%20%7C%201635ms%20%7C%20J2521ms%20%7C%20Q45.0%20%7C%20Xray
