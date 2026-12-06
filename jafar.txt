@@ -1,13 +1,14 @@
-#profile-title: JafarVPN V20 | 6 verified nodes
+#profile-title: JafarVPN V20 | 7 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-06 18:07:16 +0330
+#updated-at: 2026-12-06 20:07:22 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=6; published=6; avg-score=56.65
+#cycle-stats: tested=60; passed=7; published=7; avg-score=63.91
 
-vless://8892e34a-339b-4526-b88d-cf68c516231c@152.70.58.201:443?security=reality&encryption=none&pbk=Hg_ivwbClYmR-SEHdoGgq4yEk6ltbjS5c4yiQRa4_28&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.nvidia.com&sid=52c723e0fad49689#01%20%7C%20VLESS%20%7C%20466ms%20%7C%20J83ms%20%7C%20Q87.5%20%7C%20Xray
-vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b10251e.vmagnum.win#02%20%7C%20VLESS%20%7C%201152ms%20%7C%20J76ms%20%7C%20Q71.6%20%7C%20Xray
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@196.242.3.9:443?encryption=none&fp=chrome&headerType=none&path=%2F&pbk=9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w&security=reality&sid=81aa48dc17a132ee&sni=c12d96t.es7.h1clayd.click&type=tcp#03%20%7C%20VLESS%20%7C%201627ms%20%7C%20J482ms%20%7C%20Q55.4%20%7C%20Xray
-vless://00000000-0000-0001-0000-000000000000@176.114.83.145:443?encryption=none&security=tls&sni=pahocvqbxnqezrxqgy.fcloudservices.site&type=tcp&headerType=none#04%20%7C%20VLESS%20%7C%20984ms%20%7C%20J580ms%20%7C%20Q50.4%20%7C%20Xray
-vless://8bc569d4-ecad-4e0a-adda-4aabf731e1b0@147.45.210.139:443?encryption=none&security=reality&sni=dl-cdn.alpinelinux.org&pbk=wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28&type=tcp&headerType=none#05%20%7C%20VLESS%20%7C%202606ms%20%7C%20J3582ms%20%7C%20Q45.0%20%7C%20Xray
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@196.196.148.229:443?&security=reality&pbk=Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg&sid=755b0495328ac861&fp=firefox&sni=c3c488t.de27.hopnode.icu&type=tcp&headerType=none&host=c3c488t.de27.hopnode.icu&path=%2F#06%20%7C%20VLESS%20%7C%201727ms%20%7C%20J1081ms%20%7C%20Q30.0%20%7C%20Xray
+vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@v5p.sabermusic.ir:443?encryption=none&security=tls&type=tcp&headerType=none#01%20%7C%20VLESS%20%7C%20386ms%20%7C%20J29ms%20%7C%20Q90.4%20%7C%20Xray
+vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&security=reality&sni=www.cloudflare.com&type=tcp#02%20%7C%20VLESS%20%7C%20807ms%20%7C%20J21ms%20%7C%20Q80.8%20%7C%20Xray
+vless://ea4aec36-df85-4369-b8f1-1d8da83ab1c7@163.128.98.104:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=safari&pbk=fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs&sid=147ee475565ba91c&type=tcp&headerType=none#03%20%7C%20VLESS%20%7C%201047ms%20%7C%20J53ms%20%7C%20Q74.5%20%7C%20Xray
+vless://04812b68-47ad-48ee-b96d-ab9127679634@147.45.61.144:443?security=reality&encryption=none&pbk=tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=s2.frenchymyrsep.click&sid=b725584749527b07#04%20%7C%20VLESS%20%7C%20593ms%20%7C%20J3630ms%20%7C%20Q66.2%20%7C%20Xray
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@13.141.36.121:443?encryption=none&security=reality&sni=bdc5a0t.lt1.h1clayd.click&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&type=tcp&headerType=none&host=bdc5a0t.lt1.h1clayd.click#05%20%7C%20VLESS%20%7C%202532ms%20%7C%20J332ms%20%7C%20Q58.4%20%7C%20Xray
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b10251e.vmagnum.win#06%20%7C%20VLESS%20%7C%201408ms%20%7C%20J1447ms%20%7C%20Q47.1%20%7C%20Xray
+vless://8bc569d4-ecad-4e0a-adda-4aabf731e1b0@147.45.210.139:443?encryption=none&security=reality&sni=dl-cdn.alpinelinux.org&pbk=wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28&type=tcp&headerType=none#07%20%7C%20VLESS%20%7C%202712ms%20%7C%20J2373ms%20%7C%20Q30.0%20%7C%20Xray
