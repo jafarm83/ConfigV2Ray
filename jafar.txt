@@ -1,13 +1,11 @@
-#profile-title: JafarVPN V20 | 6 verified nodes
+#profile-title: JafarVPN V20 | 4 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-07 18:08:30 +0330
+#updated-at: 2026-12-07 20:07:29 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=6; published=6; avg-score=70.91
+#cycle-stats: tested=60; passed=4; published=4; avg-score=68.44
 
-vless://c1e03378-a52a-0002-898a-1edd57c26ed5@94.185.83.38:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=brointelengence.com&fp=chrome&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&sid=1c3e8241a8743df9&type=tcp&headerType=none#01%20%7C%20VLESS%20%7C%20421ms%20%7C%20J35ms%20%7C%20Q89.5%20%7C%20Xray
-vless://3fca127d-f515-4afe-8742-32478fc784e4@104.224.47.81:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=crops-video.download&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=tcp&headerType=none#02%20%7C%20VLESS%20%7C%20563ms%20%7C%20J210ms%20%7C%20Q82.7%20%7C%20Xray
-vless://IMBAVPN_ebe820b6_1_1@155.212.190.83:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=amd.com&fp=chrome&pbk=bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0&sid=02&spx=%2FTRwCijNnVTcT8OH&type=tcp&headerType=none#03%20%7C%20VLESS%20%7C%20718ms%20%7C%20J62ms%20%7C%20Q82.0%20%7C%20Xray
-vless://3fca127d-f515-4afe-8742-32478fc784e4@nl-ams-ovh-02.kolhoz.fuck-rkn.xyz:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=crops-video.download&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=tcp&headerType=none#04%20%7C%20VLESS%20%7C%20508ms%20%7C%20J2297ms%20%7C%20Q68.2%20%7C%20Xray
-vless://8344360f-0349-4784-a19f-33fd92e89389@172.67.192.112:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#05%20%7C%20VLESS%20%7C%201245ms%20%7C%20J639ms%20%7C%20Q58.2%20%7C%20Xray
-vmess://eyJ2IjoiMiIsInBzIjoiMDYgfCBWTUVTUyB8IDE4NjZtcyB8IEoxMDQ2bXMgfCBRNDUuMCB8IFhyYXkiLCJhZGQiOiIxOTIuOS4yNTAuMjQxIiwicG9ydCI6IjQ0MyIsImlkIjoiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6ImF2Z29iZWF0Lm9yZyIsInBhdGgiOiIvbGlua3Z3cyIsInRscyI6InRscyIsInNuaSI6ImF2Z29iZWF0Lm9yZyIsImFscG4iOiIiLCJmcCI6IiIsImluc2VjdXJlIjoiMCIsInZjbiI6IiIsInBjcyI6IiJ9
+vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@104.164.82.74:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=mother-earth.fyi&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=tcp&headerType=none#01%20%7C%20VLESS%20%7C%20443ms%20%7C%20J37ms%20%7C%20Q88.9%20%7C%20Xray
+vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?path=/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&security=tls&encryption=none&insecure=0&host=farsnewsir.pages.dev&type=ws&allowInsecure=0&sni=farsnewsir.pages.dev#02%20%7C%20VLESS%20%7C%20510ms%20%7C%20J29ms%20%7C%20Q87.5%20%7C%20Xray
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?&security=reality&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&fp=firefox&sni=6d0d3ct.se5.h1clayd.shop&type=tcp&headerType=none&host=6d0d3ct.se5.h1clayd.shop&path=%2F#03%20%7C%20VLESS%20%7C%202561ms%20%7C%20J634ms%20%7C%20Q52.3%20%7C%20Xray
+vless://8344360f-0349-4784-a19f-33fd92e89389@172.67.192.112:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#04%20%7C%20VLESS%20%7C%201822ms%20%7C%20J1399ms%20%7C%20Q45.0%20%7C%20Xray
