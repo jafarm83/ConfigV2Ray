@@ -1,11 +1,16 @@
-#profile-title: JafarVPN V20 | 4 verified nodes
+#profile-title: JafarVPN V20 | 9 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-07 02:07:39 +0330
+#updated-at: 2026-12-07 04:05:44 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=4; published=4; avg-score=75.55
+#cycle-stats: tested=60; passed=10; published=9; avg-score=75.36
 
-vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@179.254.166.6:443?sni=voucherportal.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=firefox&security=tls#01%20%7C%20VLESS%20%7C%20235ms%20%7C%20J307ms%20%7C%20Q88.4%20%7C%20Xray
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@212.17.225.65:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ger10.starmy.store&fp=firefox&pbk=KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw&sid=7a0120ca0e48b68d&type=tcp&headerType=none#02%20%7C%20VLESS%20%7C%20429ms%20%7C%20J101ms%20%7C%20Q88.0%20%7C%20Xray
-vless://55b3fd10-3658-40a2-8951-ec90932d1d30@188.114.98.0:443?path=/SiNAVM-SiNAVM-SiNAVM-SiNAVM&security=tls&alpn=http/1.1&encryption=none&fm={"tcp": [{"type": "fragment", "settings": {"packets": "tlshello", "lengths": ["0", "104", "1"], "delays": ["0"], "maxSplit": "0"}},{"type": "fragment", "settings": {"packets": "1-1", "lengths": ["114", "1"], "delays": ["1"], "maxSplit": "11"}}]}&insecure=0&host=sinavm2.soft10.ir&fp=unsafe&type=ws&allowInsecure=0&sni=sinavm2.soft10.ir#03%20%7C%20VLESS%20%7C%201027ms%20%7C%20J636ms%20%7C%20Q63.3%20%7C%20Xray
-vless://213224a4-6cd1-b7f4-8bbc-4f50e5ed847b@xray-ikmqcro3-rapid-river-6.cloady.io:443?encryption=none&security=tls&sni=xray-ikmqcro3-rapid-river-6.cloady.io&type=ws&path=%2Fc54a815e676d9acc#04%20%7C%20VLESS%20%7C%201287ms%20%7C%20J372ms%20%7C%20Q62.5%20%7C%20Xray
+vless://792adb6f-cf3d-0001-92a7-018295ec24e6@94.228.222.89:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=key-master-saver.com&fp=chrome&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&sid=1c3e8241a8743df9&type=tcp&headerType=none#01%20%7C%20VLESS%20%7C%20397ms%20%7C%20J25ms%20%7C%20Q90.2%20%7C%20Xray
+vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@196.240.125.226:8443?security=tls&encryption=none&insecure=0&host=/?Telegram---i10VPN&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b0f0c5e.vmagnum.win#02%20%7C%20VLESS%20%7C%20594ms%20%7C%20J27ms%20%7C%20Q85.6%20%7C%20Xray
+vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?security=tls&encryption=none&headerType=none&type=tcp&sni=wccfu-ru-79dc.my-fade.cloud#03%20%7C%20VLESS%20%7C%20593ms%20%7C%20J90ms%20%7C%20Q84.4%20%7C%20Xray
+vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?path=/&security=tls&encryption=none&insecure=0&host=farsnewsir.pages.dev&type=ws&allowInsecure=0&sni=farsnewsir.pages.dev#04%20%7C%20VLESS%20%7C%20641ms%20%7C%20J51ms%20%7C%20Q84.0%20%7C%20Xray
+vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&host=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#05%20%7C%20VLESS%20%7C%20341ms%20%7C%20J0ms%20%7C%20Q77.0%20%7C%20Xray
+vless://4d62984d-d8cf-44e1-bc39-beae60a75416@xray1-direct-mci1-fs-ce.freesocks.work:443?security=reality&encryption=none&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dl.google.com#06%20%7C%20VLESS%20%7C%201024ms%20%7C%20J31ms%20%7C%20Q75.5%20%7C%20Xray
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=s3.plumstatic.com#07%20%7C%20VLESS%20%7C%201215ms%20%7C%20J80ms%20%7C%20Q70.0%20%7C%20Xray
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@nl.alpheratzz.org:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=api-v1-6b10251e.vmagnum.win&fp=firefox&alpn=h2&type=tcp&headerType=none&host=nl.alpheratzz.org&path=%2F#08%20%7C%20VLESS%20%7C%201048ms%20%7C%20J454ms%20%7C%20Q66.5%20%7C%20Xray
+vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?security=reality&encryption=none&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&host=passport.yandex.ru&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=e6#09%20%7C%20VLESS%20%7C%201629ms%20%7C%20J1090ms%20%7C%20Q45.0%20%7C%20Xray
