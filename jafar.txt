@@ -1,14 +1,13 @@
-#profile-title: JafarVPN V20 | 7 verified nodes
+#profile-title: JafarVPN V20 | 6 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-08 20:06:54 +0330
+#updated-at: 2026-12-08 22:05:57 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=7; published=7; avg-score=66.67
+#cycle-stats: tested=60; passed=6; published=6; avg-score=67.32
 
-vless://f7b5d933-d966-46f2-bf16-7824eeb41dfc@178.130.46.232:443?security=reality&encryption=none&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=nl01.oasisv.su&sid=e632bdae512b4ccc#01%20%7C%20VLESS%20%7C%20388ms%20%7C%20J76ms%20%7C%20Q89.4%20%7C%20Xray
-vless://6e79ac0c-fe6a-4160-9ce3-27bc98a8d8dd@87.58.203.176:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=nl15.zelviroi.org&fp=chrome&pbk=FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8&sid=7da3ba09a037e956&type=tcp&headerType=none#02%20%7C%20VLESS%20%7C%20399ms%20%7C%20J65ms%20%7C%20Q89.4%20%7C%20Xray
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.212:8443?security=tls&encryption=none&insecure=0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=edge&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#03%20%7C%20VLESS%20%7C%201104ms%20%7C%20J124ms%20%7C%20Q71.8%20%7C%20Xray
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@212.17.225.65:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ger10.starmy.store&pbk=KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw&sid=7a0120ca0e48b68d&type=tcp&headerType=none#04%20%7C%20VLESS%20%7C%20497ms%20%7C%20J1931ms%20%7C%20Q68.4%20%7C%20Xray
-vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?security=tls&encryption=none&insecure=0&host=wccfu-ru-79dc.my-fade.cloud&headerType=none&type=tcp&allowInsecure=0&sni=wccfu-ru-79dc.my-fade.cloud#05%20%7C%20VLESS%20%7C%20784ms%20%7C%20J206ms%20%7C%20Q62.6%20%7C%20Xray
-vless://bc912911-ebd1-4df7-85aa-8173ff03637c@82.148.230.250:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=safari&pbk=sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg&sid=34d522eb873ccc55&type=tcp&headerType=none#06%20%7C%20VLESS%20%7C%201067ms%20%7C%20J3375ms%20%7C%20Q55.1%20%7C%20Xray
-vless://213224a4-6cd1-b7f4-8bbc-4f50e5ed847b@xray-ikmqcro3-rapid-river-6.cloady.io:443?encryption=none&security=tls&sni=xray-ikmqcro3-rapid-river-6.cloady.io&type=ws&path=%2Fc54a815e676d9acc#07%20%7C%20VLESS%20%7C%202585ms%20%7C%20J1337ms%20%7C%20Q30.0%20%7C%20Xray
+vless://23330bd9-62f9-0001-b0a2-41c7951bb51b@178.254.168.56:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=brointelengence.com&fp=chrome&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&sid=1c3e8241a8743df9&type=tcp&headerType=none&host=brointelengence.com&path=%2F#01%20%7C%20VLESS%20%7C%20450ms%20%7C%20J102ms%20%7C%20Q87.5%20%7C%20Xray
+vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=farsnewsir.pages.dev&type=ws&allowInsecure=0&sni=farsnewsir.pages.dev#02%20%7C%20VLESS%20%7C%20535ms%20%7C%20J310ms%20%7C%20Q81.3%20%7C%20Xray
+vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&host=--v2rayNplus--v2rayNplus--v2rayNplus--v2rayNplus--&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#03%20%7C%20VLESS%20%7C%20408ms%20%7C%20J76ms%20%7C%20Q74.0%20%7C%20Xray
+vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.35:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&host=yahoo.com/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#04%20%7C%20VLESS%20%7C%20842ms%20%7C%20J1151ms%20%7C%20Q60.4%20%7C%20Xray
+vless://bc912911-ebd1-4df7-85aa-8173ff03637c@82.148.230.250:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=safari&pbk=sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg&sid=34d522eb873ccc55&type=tcp&headerType=none#05%20%7C%20VLESS%20%7C%201076ms%20%7C%20J203ms%20%7C%20Q55.8%20%7C%20Xray
+vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@de-fra-2.opentun.net:8443?mode=gun&security=reality&encryption=none&authority=www.bing.com&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&fp=chrome&spx=%2F&type=grpc&serviceName=opentun-grpc&sni=www.bing.com&sid=be7988e8#06%20%7C%20VLESS%20%7C%201577ms%20%7C%20J3840ms%20%7C%20Q45.0%20%7C%20Xray
