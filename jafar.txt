@@ -1,13 +1,13 @@
 #profile-title: JafarVPN V20 | 6 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-08 08:05:26 +0330
+#updated-at: 2026-12-08 10:06:06 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=6; published=6; avg-score=70.74
+#cycle-stats: tested=60; passed=6; published=6; avg-score=67.92
 
-vless://eaeb11df-db7e-48e1-8083-2f8550cca695@uk5c.0a0.uk:443?security=reality&encryption=none&pbk=VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=4a1fc9b79d8314d4#01%20%7C%20VLESS%20%7C%20512ms%20%7C%20J73ms%20%7C%20Q86.6%20%7C%20Xray
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@179.254.148.55:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ger4.nfnpx.online&fp=firefox&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&sid=c47eebaddf019503&type=tcp&headerType=none#02%20%7C%20VLESS%20%7C%20518ms%20%7C%20J99ms%20%7C%20Q85.9%20%7C%20Xray
-vless://e249a4d4-4264-4298-9a96-12a7a501db6a@85.192.30.250:8443?security=reality&encryption=none&pbk=uES_htUBRFzSSCbHU2Bxk5D3mtQmKfSKhD8pmzZmRxc&headerType=none&fp=qq&type=tcp&sni=max.ru#03%20%7C%20VLESS%20%7C%20642ms%20%7C%20J92ms%20%7C%20Q83.2%20%7C%20Xray
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.168:443?security=reality&type=tcp&packetEncoding=xudp&sni=yahoo.com&fp=ios&flow=xtls-rprx-vision&sid=c39cc7310a&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg#04%20%7C%20VLESS%20%7C%20795ms%20%7C%20J135ms%20%7C%20Q78.8%20%7C%20Xray
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@196.242.3.9:443?encryption=none&security=reality&sni=3eee18g.es7.h1clayd.click&fp=firefox&pbk=ZMBsIiSpbCxqFqLF0mQoU6biVUEt4VSBF27yNqGj6CM&sid=bcdf2f17d7371e1c&type=grpc&authority=&serviceName=014330a0bc49&mode=gun#05%20%7C%20VLESS%20%7C%203119ms%20%7C%20J2187ms%20%7C%20Q45.0%20%7C%20Xray
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.85:443?encryption=none&security=reality&sni=5d0319t.nl7.h1clayd.click&fp=chrome&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&type=tcp&headerType=none#06%20%7C%20VLESS%20%7C%203350ms%20%7C%20J2531ms%20%7C%20Q45.0%20%7C%20Xray
+vless://88896e1e-f57f-4756-8b8c-03c957c52638@n-eu-kdcs.cedarloopsync.com:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=n-eu-kdcs.cedarloopsync.com&fp=chrome&pbk=-pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc&sid=05f38d9594e5b99b&type=tcp&headerType=none#01%20%7C%20VLESS%20%7C%20418ms%20%7C%20J18ms%20%7C%20Q89.9%20%7C%20Xray
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@files.plumstatic.com:443?path=%2Fws&security=tls&encryption=none&fp=chrome&type=ws&allowInsecure=0&sni=files.plumstatic.com#02%20%7C%20VLESS%20%7C%20697ms%20%7C%20J64ms%20%7C%20Q82.5%20%7C%20Xray
+vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@164.5.225.125:443?encryption=none&security=reality&sni=55661dt.nl9.hopnode.icu&fp=firefox&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&type=tcp&headerType=none&host=55661dt.nl9.hopnode.icu&path=%2F#03%20%7C%20VLESS%20%7C%20838ms%20%7C%20J76ms%20%7C%20Q78.9%20%7C%20Xray
+vless://43BCAE0A-10A6-4003-8615-BD510F4215BA@fr-free.fastestrelay.com:443?path=%2F700gvl-us-free&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=fr-free.fastestrelay.com#04%20%7C%20VLESS%20%7C%20937ms%20%7C%20J176ms%20%7C%20Q74.6%20%7C%20Xray
+vless://48b0e993-c3a4-4f7e-a771-36c64095fb0e@154.40.137.87:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=firefox&security=reality&pbk=6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng&sid=93923204863bd5bd#05%20%7C%20VLESS%20%7C%201216ms%20%7C%20J1523ms%20%7C%20Q51.6%20%7C%20Xray
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none&host=6d0d3ct.se5.h1clayd.shop#06%20%7C%20VLESS%20%7C%202583ms%20%7C%20J1349ms%20%7C%20Q30.0%20%7C%20Xray
