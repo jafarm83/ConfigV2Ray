@@ -1,14 +1,16 @@
-#profile-title: JafarVPN V20 | 7 verified nodes
+#profile-title: JafarVPN V20 | 9 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-09 12:06:21 +0330
+#updated-at: 2026-12-09 14:06:42 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=7; published=7; avg-score=68.69
+#cycle-stats: tested=60; passed=9; published=9; avg-score=66.61
 
-vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=durov.sky-vault.top&fp=firefox&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&type=tcp&headerType=none#01%20%7C%20VLESS%20%7C%20626ms%20%7C%20J37ms%20%7C%20Q84.7%20%7C%20Xray
-vless://2b884bbc-5674-4360-a782-62189b5ec314@130.78.23.12:443?security=reality&encryption=none&pbk=bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de3.global-cdn.org&sid=f7d0420b8ab26060#02%20%7C%20VLESS%20%7C%20508ms%20%7C%20J184ms%20%7C%20Q84.5%20%7C%20Xray
-vless://c1e03378-a52a-0002-898a-1edd57c26ed5@94.185.83.38:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=brointelengence.com&fp=chrome&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&sid=1c3e8241a8743df9&type=tcp&headerType=none&host=brointelengence.com#03%20%7C%20VLESS%20%7C%20555ms%20%7C%20J312ms%20%7C%20Q80.8%20%7C%20Xray
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#04%20%7C%20VLESS%20%7C%201065ms%20%7C%20J163ms%20%7C%20Q71.9%20%7C%20Xray
-vless://bc058e69-0444-4c7b-98da-bd67f0b143da@130.12.242.106:443?security=reality&encryption=none&pbk=vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=15affa0af66dfc79#05%20%7C%20VLESS%20%7C%201534ms%20%7C%20J60ms%20%7C%20Q63.8%20%7C%20Xray
-vless://c7cfb9df-6669-0001-b067-a6cebd156aa9@81.177.219.9:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&headerType=none&fp=chrome&type=tcp&sni=qospnctxoflmacqsro.fcloudservices.site#06%20%7C%20VLESS%20%7C%201432ms%20%7C%20J876ms%20%7C%20Q49.1%20%7C%20Xray
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.56:443?encryption=none&type=ws&security=tls&sni=jp3.yohototo.top&fp=unsafe&host=jp3.yohototo.top&path=/tyxyws#07%20%7C%20VLESS%20%7C%203355ms%20%7C%20J194ms%20%7C%20Q46.1%20%7C%20Xray
+vless://eba1353a-e926-476d-b92b-5370f85467be@179.253.160.59:8443?security=reality&encryption=none&pbk=awCMX-oqu_IX--GT6zFN730RlDibgKpd6pRFqkZ9SGI&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=nl12.zelviroi.org&sid=bcc28fb511500088#01%20%7C%20VLESS%20%7C%20399ms%20%7C%20J22ms%20%7C%20Q90.2%20%7C%20Xray
+vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@45.61.138.145:443/?type=grpc&encryption=none&serviceName=assets0949de8b9829&security=tls&sni=lond-1.turbo-tunnel.com&fp=firefox#02%20%7C%20VLESS%20%7C%20283ms%20%7C%20J362ms%20%7C%20Q86.2%20%7C%20Xray
+vless://397ed0a1-5afd-472b-b3d8-3112146bceef@upload.plumstatic.com:443?path=%2Fws&security=tls&encryption=none&type=ws&sni=upload.plumstatic.com#03%20%7C%20VLESS%20%7C%20743ms%20%7C%20J319ms%20%7C%20Q76.3%20%7C%20Xray
+vmess://eyJ2IjoiMiIsInBzIjoiMDQgfCBWTUVTUyB8IDEwOTFtcyB8IEo4MG1zIHwgUTcyLjkgfCBYcmF5IiwiYWRkIjoiMTY5LjE5Ny4xNDEuMTU5IiwicG9ydCI6IjQ0MyIsImlkIjoiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6ImF2Z29iZWF0Lm9yZyIsInBhdGgiOiIvbGlua3Z3cyIsInRscyI6InRscyIsInNuaSI6ImF2Z29iZWF0Lm9yZyIsImFscG4iOiIiLCJmcCI6IiIsImluc2VjdXJlIjoiMCIsInZjbiI6IiIsInBjcyI6IiJ9
+vless://a297506d-7144-40dd-95a8-8f36294ca7ba@144.31.166.216:8443?encryption=none&security=reality&sni=chatgpt.com&pbk=P_cdQAUz9wosfHFZp0XcKe5b9cWb0YdBVOA3F9MpPhg&type=grpc&authority=&serviceName=api&mode=gun#05%20%7C%20VLESS%20%7C%20354ms%20%7C%20J1366ms%20%7C%20Q71.7%20%7C%20Xray
+vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af#06%20%7C%20VLESS%20%7C%20675ms%20%7C%20J747ms%20%7C%20Q69.3%20%7C%20Xray
+vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.20.160.11:443?encryption=none&security=tls&sni=uk1.connectsuite.org&fp=firefox&type=ws&host=uk1.connectsuite.org&path=%2Fcdn-cgi%2Fws#07%20%7C%20VLESS%20%7C%201519ms%20%7C%20J643ms%20%7C%20Q52.1%20%7C%20Xray
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@193.3.189.14:443?sni=ea3933t.fi1.h1clayd.click&type=tcp&sid=8bb8b79f1b956c75&headerType=none&pbk=WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY&encryption=none&security=reality#08%20%7C%20VLESS%20%7C%201914ms%20%7C%20J125ms%20%7C%20Q47.5%20%7C%20Xray
+vless://04812b68-47ad-48ee-b96d-ab9127679634@147.45.61.144:443?security=reality&encryption=none&pbk=tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=s2.frenchymyrsep.click&sid=b725584749527b07#09%20%7C%20VLESS%20%7C%203689ms%20%7C%20J842ms%20%7C%20Q33.2%20%7C%20Xray
