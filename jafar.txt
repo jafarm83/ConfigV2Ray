@@ -1,13 +1,14 @@
-#profile-title: JafarVPN V20 | 6 verified nodes
+#profile-title: JafarVPN V20 | 7 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-09 10:06:24 +0330
+#updated-at: 2026-12-09 12:06:21 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=7; published=6; avg-score=68.64
+#cycle-stats: tested=60; passed=7; published=7; avg-score=68.69
 
-vless://a5ab68e6-705d-4df6-af68-a6968d11f0bb@179.254.166.7:443?sni=slotsecondary.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=chrome&security=tls#01%20%7C%20VLESS%20%7C%20222ms%20%7C%20J226ms%20%7C%20Q90.3%20%7C%20Xray
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?encryption=none&security=tls&sni=farsnewsir.pages.dev&insecure=0&allowInsecure=0&type=ws&host=farsnewsir.pages.dev&path=/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560#02%20%7C%20VLESS%20%7C%20460ms%20%7C%20J18ms%20%7C%20Q88.9%20%7C%20Xray
-vless://e627a516-1933-4eb0-aab9-8bc5083ddc7c@142.249.63.51:443?&security=reality&flow=xtls-rprx-vision&pbk=0D-2QEVYRsETU6kMLm5O89Y01P8hiXqCaaOGxvzyeD4&sid=75f8e8aa8cebf3d9&fp=safari&sni=www.apple.com&type=tcp&headerType=none&host=www.apple.com&path=%2F#03%20%7C%20VLESS%20%7C%201063ms%20%7C%20J49ms%20%7C%20Q74.2%20%7C%20Xray
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none&host=6d0d3ct.se5.h1clayd.shop&path=%2F#04%20%7C%20VLESS%20%7C%20944ms%20%7C%20J1268ms%20%7C%20Q58.0%20%7C%20Xray
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@193.3.189.14:443?sni=ea3933t.fi1.h1clayd.click&type=tcp&sid=8bb8b79f1b956c75&headerType=none&pbk=WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY&encryption=none&security=reality#05%20%7C%20VLESS%20%7C%201960ms%20%7C%20J478ms%20%7C%20Q55.4%20%7C%20Xray
-vmess://eyJ2IjoiMiIsInBzIjoiMDYgfCBWTUVTUyB8IDI2OTZtcyB8IEoyNDkwbXMgfCBRNDUuMCB8IFhyYXkiLCJhZGQiOiIxNDEuMTkzLjIxMy4yMCIsInBvcnQiOiI4NDQzIiwiaWQiOiJiZDY3ZmNkMi1lYzM0LTQwYTYtYWFjNi02NzczMWYyZDcwMTEiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0IjoibWF0cml4LnBob25pY3NpbmRpYS5tb2JpIiwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJtYXRyaXgucGhvbmljc2luZGlhLm1vYmkiLCJhbHBuIjoiIiwiZnAiOiIiLCJpbnNlY3VyZSI6IjAiLCJ2Y24iOiIiLCJwY3MiOiIifQ==
+vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=durov.sky-vault.top&fp=firefox&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&type=tcp&headerType=none#01%20%7C%20VLESS%20%7C%20626ms%20%7C%20J37ms%20%7C%20Q84.7%20%7C%20Xray
+vless://2b884bbc-5674-4360-a782-62189b5ec314@130.78.23.12:443?security=reality&encryption=none&pbk=bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de3.global-cdn.org&sid=f7d0420b8ab26060#02%20%7C%20VLESS%20%7C%20508ms%20%7C%20J184ms%20%7C%20Q84.5%20%7C%20Xray
+vless://c1e03378-a52a-0002-898a-1edd57c26ed5@94.185.83.38:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=brointelengence.com&fp=chrome&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&sid=1c3e8241a8743df9&type=tcp&headerType=none&host=brointelengence.com#03%20%7C%20VLESS%20%7C%20555ms%20%7C%20J312ms%20%7C%20Q80.8%20%7C%20Xray
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#04%20%7C%20VLESS%20%7C%201065ms%20%7C%20J163ms%20%7C%20Q71.9%20%7C%20Xray
+vless://bc058e69-0444-4c7b-98da-bd67f0b143da@130.12.242.106:443?security=reality&encryption=none&pbk=vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=15affa0af66dfc79#05%20%7C%20VLESS%20%7C%201534ms%20%7C%20J60ms%20%7C%20Q63.8%20%7C%20Xray
+vless://c7cfb9df-6669-0001-b067-a6cebd156aa9@81.177.219.9:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&headerType=none&fp=chrome&type=tcp&sni=qospnctxoflmacqsro.fcloudservices.site#06%20%7C%20VLESS%20%7C%201432ms%20%7C%20J876ms%20%7C%20Q49.1%20%7C%20Xray
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.56:443?encryption=none&type=ws&security=tls&sni=jp3.yohototo.top&fp=unsafe&host=jp3.yohototo.top&path=/tyxyws#07%20%7C%20VLESS%20%7C%203355ms%20%7C%20J194ms%20%7C%20Q46.1%20%7C%20Xray
