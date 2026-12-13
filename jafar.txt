@@ -1,12 +1,11 @@
-#profile-title: JafarVPN V20 | 5 verified nodes
+#profile-title: JafarVPN V20 | 4 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-13 10:05:33 +0330
+#updated-at: 2026-12-13 12:06:00 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=5; published=5; avg-score=63.8
+#cycle-stats: tested=60; passed=4; published=4; avg-score=46.71
 
-vless://d10ea503-b527-4b00-8636-bdf5d44845af@2.31.216.133:2083?security=reality&encryption=none&pbk=7hRu7YMiWOLpuGFZlfvkxHzjYWlykKdlWeW6R3fo8RY&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=e17a4b39c5853660#01%20%7C%20VLESS%20%7C%20424ms%20%7C%20J52ms%20%7C%20Q89.1%20%7C%20Xray
-vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@tajomk.co.uk:2083?security=reality&encryption=none&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tajomk.co.uk&sid=8f1672adae6b9a11#02%20%7C%20VLESS%20%7C%20568ms%20%7C%20J105ms%20%7C%20Q84.7%20%7C%20Xray
-vmess://eyJhZGQiOiIxODguMTE0Ljk2LjEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsImlkIjoiODBiZTJkZWItM2IyNy00Nzc1LTliZDEtN2YyYTJiOWMyNjFiIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicG9ydCI6IjQ0MyIsInBzIjoiMDMgfCBWTUVTUyB8IDExMTBtcyB8IEoxMW1zIHwgUTU4LjkgfCBYcmF5Iiwic2N5IjoiYXV0byIsInNuaSI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiJ9
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@136.148.214.36:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none#04%20%7C%20VLESS%20%7C%202135ms%20%7C%20J984ms%20%7C%20Q45.3%20%7C%20Xray
-vless://45e66283-51ea-4184-8104-bef27b73b989@196.196.148.234:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=8cc3e3t.us12.safetunn.shop&fp=firefox&pbk=7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI&sid=0fce982486ad9e62&type=tcp&headerType=none#05%20%7C%20VLESS%20%7C%202104ms%20%7C%20J446ms%20%7C%20Q41.1%20%7C%20Xray
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@153.56.229.45:443?security=reality&encryption=none&pbk=a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY&headerType=none&type=tcp&sni=db66aft.ch1.h1clayd.click&sid=8e80a263986b5eac#01%20%7C%20VLESS%20%7C%20568ms%20%7C%20J453ms%20%7C%20Q77.7%20%7C%20Xray
+vless://9a97725d-12f6-4b67-9153-37d7130799f7@177.1.187.228:8443?&security=reality&flow=xtls-rprx-vision&pbk=8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs&fp=firefox&packet-encoding=xudp&sni=partners.gosuslugi.ru&type=tcp&headerType=none&host=partners.gosuslugi.ru&path=%2F#02%20%7C%20VLESS%20%7C%201437ms%20%7C%20J1496ms%20%7C%20Q46.5%20%7C%20Xray
+vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?security=reality&encryption=none&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision-udp443&sni=passport.yandex.ru&sid=e6#03%20%7C%20VLESS%20%7C%201386ms%20%7C%20J1596ms%20%7C%20Q32.7%20%7C%20Xray
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none#04%20%7C%20VLESS%20%7C%205129ms%20%7C%20J1670ms%20%7C%20Q30.0%20%7C%20Xray
