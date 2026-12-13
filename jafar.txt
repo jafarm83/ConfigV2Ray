@@ -1,10 +1,10 @@
 #profile-title: JafarVPN V20 | 3 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-13 16:06:40 +0330
+#updated-at: 2026-12-13 18:06:08 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=3; published=3; avg-score=63.87
+#cycle-stats: tested=60; passed=3; published=3; avg-score=52.72
 
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#01%20%7C%20VLESS%20%7C%20931ms%20%7C%20J112ms%20%7C%20Q76.0%20%7C%20Xray
-vless://4b1f802a-1004-4ab1-8f8a-a44c0cb70f87@de1.0a0.uk:443?security=reality&encryption=none&pbk=rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=d7f53772804d2cd0#02%20%7C%20VLESS%20%7C%20652ms%20%7C%20J2126ms%20%7C%20Q64.8%20%7C%20Xray
-vless://43BCAE0A-10A6-4003-8615-BD510F4215BA@167.17.70.66:443?path=%2F700gvl-us-free&security=tls&encryption=none&insecure=0&host=fr-free.fastestrelay.com&type=ws&allowInsecure=0&sni=fr-free.fastestrelay.com#03%20%7C%20VLESS%20%7C%201252ms%20%7C%20J1189ms%20%7C%20Q50.8%20%7C%20Xray
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.250:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none#01%20%7C%20VLESS%20%7C%201108ms%20%7C%20J98ms%20%7C%20Q72.2%20%7C%20Xray
+vless://0ef68b29-266e-4e0a-b935-eaa02975a439@31.56.18.99:443?security=reality&encryption=none&pbk=RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8&host=%2F%3FTelegram—%40i10VPN&headerType=none&fp=safari&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=play.cloudconsole.ru&sid=d16188300cd57a53#02%20%7C%20VLESS%20%7C%201147ms%20%7C%20J2205ms%20%7C%20Q53.2%20%7C%20Xray
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@89.150.40.253:443?encryption=none&security=reality&sni=c2a3fcg.de27.hopnode.icu&fp=firefox&pbk=l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s&sid=54a479e84023e8c0&spx=%2F&type=grpc&authority=&serviceName=7b9452553f64&mode=gun#03%20%7C%20VLESS%20%7C%201383ms%20%7C%20J2035ms%20%7C%20Q32.7%20%7C%20Xray
