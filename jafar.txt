@@ -1,11 +1,10 @@
-#profile-title: JafarVPN V20 | 4 verified nodes
+#profile-title: JafarVPN V20 | 3 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-13 12:06:00 +0330
+#updated-at: 2026-12-13 14:05:00 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=4; published=4; avg-score=46.71
+#cycle-stats: tested=60; passed=3; published=3; avg-score=52.89
 
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@153.56.229.45:443?security=reality&encryption=none&pbk=a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY&headerType=none&type=tcp&sni=db66aft.ch1.h1clayd.click&sid=8e80a263986b5eac#01%20%7C%20VLESS%20%7C%20568ms%20%7C%20J453ms%20%7C%20Q77.7%20%7C%20Xray
-vless://9a97725d-12f6-4b67-9153-37d7130799f7@177.1.187.228:8443?&security=reality&flow=xtls-rprx-vision&pbk=8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs&fp=firefox&packet-encoding=xudp&sni=partners.gosuslugi.ru&type=tcp&headerType=none&host=partners.gosuslugi.ru&path=%2F#02%20%7C%20VLESS%20%7C%201437ms%20%7C%20J1496ms%20%7C%20Q46.5%20%7C%20Xray
-vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?security=reality&encryption=none&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision-udp443&sni=passport.yandex.ru&sid=e6#03%20%7C%20VLESS%20%7C%201386ms%20%7C%20J1596ms%20%7C%20Q32.7%20%7C%20Xray
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none#04%20%7C%20VLESS%20%7C%205129ms%20%7C%20J1670ms%20%7C%20Q30.0%20%7C%20Xray
+vless://2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60@179.254.94.184:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.bing.com&fp=random&pbk=q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc&sid=e6052385636f0700&type=tcp&headerType=none#01%20%7C%20VLESS%20%7C%201264ms%20%7C%20J313ms%20%7C%20Q64.2%20%7C%20Xray
+vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.1:443?encryption=none&security=reality&sni=4d4f0et.ee5.safetunn.shop&fp=firefox&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&type=tcp&headerType=none&host=4d4f0et.ee5.safetunn.shop&path=%2F#02%20%7C%20VLESS%20%7C%202996ms%20%7C%20J779ms%20%7C%20Q49.4%20%7C%20Xray
+vless://55bd4521-3f45-4749-9855-6f37d0140984@199.19.77.70:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=da1c91t.es2.hopnode.icu&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3&type=tcp&headerType=none&host=da1c91t.es2.hopnode.icu#03%20%7C%20VLESS%20%7C%203589ms%20%7C%20J1763ms%20%7C%20Q45.0%20%7C%20Xray
