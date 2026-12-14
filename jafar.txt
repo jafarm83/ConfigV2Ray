@@ -1,12 +1,11 @@
-#profile-title: JafarVPN V20 | 5 verified nodes
+#profile-title: JafarVPN V20 | 4 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-14 18:06:29 +0330
+#updated-at: 2026-12-14 20:06:09 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=5; published=5; avg-score=72.1
+#cycle-stats: tested=60; passed=4; published=4; avg-score=60.96
 
-vless://04812b68-47ad-48ee-b96d-ab9127679634@147.45.61.144:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=s2.frenchymyrsep.click&fp=chrome&pbk=tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs&sid=b725584749527b07&type=tcp&headerType=none#01%20%7C%20VLESS%20%7C%20475ms%20%7C%20J89ms%20%7C%20Q87.1%20%7C%20Xray
-vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?security=reality&type=raw&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d5f348390b201e86&pbk=7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg#02%20%7C%20VLESS%20%7C%20877ms%20%7C%20J33ms%20%7C%20Q78.9%20%7C%20Xray
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.251:8443?security=tls&encryption=none&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#03%20%7C%20VLESS%20%7C%201023ms%20%7C%20J179ms%20%7C%20Q72.5%20%7C%20Xray
-vless://04bceda2-98aa-4de4-bdf5-868773e552bb@ge.eclipsecore.is:443?security=reality&encryption=none&pbk=7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit78.eclipsecore.is&sid=f9fa6cd4cd545ba9#04%20%7C%20VLESS%20%7C%20756ms%20%7C%20J1626ms%20%7C%20Q62.4%20%7C%20Xray
-vless://a88ea8bf-7001-4e29-a9bb-379f6778195c@87.242.95.122:443?mode=gun&security=reality&encryption=none&pbk=Ju_5v-rynUwHXyMxi6hW_mYtS6VhKVKXIS_hETsVVE4&fp=firefox&type=grpc&serviceName=%2Fv1%2Fsegment%2F9f3c1a7be04d2856%2FTun%7CFetch&sni=87.242.95.122&sid=1a90ff47cb2e6d08#05%20%7C%20VLESS%20%7C%20619ms%20%7C%20J550ms%20%7C%20Q59.6%20%7C%20Xray
+vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=mother-earth.fyi&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=tcp&headerType=none#01%20%7C%20VLESS%20%7C%20432ms%20%7C%20J159ms%20%7C%20Q86.7%20%7C%20Xray
+vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.217:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=durov.sky-vault.top&fp=chrome&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&type=tcp&headerType=none#02%20%7C%20VLESS%20%7C%20662ms%20%7C%20J65ms%20%7C%20Q83.2%20%7C%20Xray
+vless://43bcae0a-10a6-4003-8615-bd510f4215ba@fr-free.fastestrelay.com:443?path=/700gvl-us-free&security=tls&encryption=none&insecure=0&host=fr-free.fastestrelay.com&fp=chrome&type=ws&allowInsecure=0&sni=fr-free.fastestrelay.com#03%20%7C%20VLESS%20%7C%201425ms%20%7C%20J395ms%20%7C%20Q43.9%20%7C%20Xray
+vless://43BCAE0A-10A6-4003-8615-BD510F4215BA@167.17.70.66:443?path=/700gvl-us-free&security=tls&encryption=none&insecure=0&host=fr-free.fastestrelay.com&type=ws&allowInsecure=0&sni=fr-free.fastestrelay.com#04%20%7C%20VLESS%20%7C%201595ms%20%7C%20J1134ms%20%7C%20Q30.0%20%7C%20Xray
