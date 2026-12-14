@@ -1,14 +1,16 @@
-#profile-title: JafarVPN V20 | 7 verified nodes
+#profile-title: JafarVPN V20 | 9 verified nodes
 #profile-update-interval: 1
-#updated-at: 2026-12-14 10:06:50 +0330
+#updated-at: 2026-12-14 12:06:14 +0330
 #test-engine: Xray functional HTTPS tunnel
 #quality-score: 45% probe success, 35% median latency, 20% jitter
-#cycle-stats: tested=60; passed=7; published=7; avg-score=72.97
+#cycle-stats: tested=60; passed=9; published=9; avg-score=71.85
 
-vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=%2F%3FTELEGRAM---------%40MigMigVPNSHOP---&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#01%20%7C%20VLESS%20%7C%20440ms%20%7C%20J50ms%20%7C%20Q88.7%20%7C%20Xray
-vless://43da38b6-16fa-47ee-a872-c225f6d7121c@185.217.108.150:443?encryption=none&security=tls&sni=senflarelink-node-rc8ni8.pages.dev&fp=chrome&type=ws&host=senflarelink-node-rc8ni8.pages.dev&path=%2F#02%20%7C%20VLESS%20%7C%20564ms%20%7C%20J20ms%20%7C%20Q86.4%20%7C%20Xray
-vless://43da38b6-16fa-47ee-a872-c225f6d7121c@185.212.62.17:443?encryption=none&security=tls&sni=senflarelink-node-3g39sp.pages.dev&fp=chrome&type=ws&host=senflarelink-node-3g39sp.pages.dev&path=%2F#03%20%7C%20VLESS%20%7C%20599ms%20%7C%20J25ms%20%7C%20Q85.5%20%7C%20Xray
-vless://43da38b6-16fa-47ee-a872-c225f6d7121c@172.66.0.118:443?encryption=none&security=tls&sni=senflarelink-node-zg8qg8.pages.dev&fp=chrome&type=ws&host=senflarelink-node-zg8qg8.pages.dev&path=%2F#04%20%7C%20VLESS%20%7C%20770ms%20%7C%20J49ms%20%7C%20Q81.0%20%7C%20Xray
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@45.144.112.55:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#05%20%7C%20VLESS%20%7C%20833ms%20%7C%20J75ms%20%7C%20Q79.1%20%7C%20Xray
-vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@179.254.166.6:443?sni=voucherportal.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=firefox&security=tls#06%20%7C%20VLESS%20%7C%201578ms%20%7C%20J1018ms%20%7C%20Q45.0%20%7C%20Xray
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none&host=6d0d3ct.se5.h1clayd.shop&path=%2F#07%20%7C%20VLESS%20%7C%201932ms%20%7C%20J2457ms%20%7C%20Q45.0%20%7C%20Xray
+vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@104.164.82.74:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=mother-earth.fyi&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=tcp&headerType=none#01%20%7C%20VLESS%20%7C%20435ms%20%7C%20J70ms%20%7C%20Q88.5%20%7C%20Xray
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@45.132.179.81:443?security=reality&encryption=none&pbk=p7hAMp-JGcXnIBeblvzthsNHE-sA0ezvShDxASW5oQw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=ru-out.eclipsecore.is&sid=c167e57472d8b20e#02%20%7C%20VLESS%20%7C%20571ms%20%7C%20J101ms%20%7C%20Q84.7%20%7C%20Xray
+vless://31bb50c4-06cf-43f0-a599-71cc3e76dc10@31.77.131.6:443?encryption=none&security=tls&sni=nl6.mmgse.dynv6.net&type=ws&path=%2Fe7b3f2a1#03%20%7C%20VLESS%20%7C%20875ms%20%7C%20J91ms%20%7C%20Q77.8%20%7C%20Xray
+vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?security=reality&type=raw&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d5f348390b201e86&pbk=7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg#04%20%7C%20VLESS%20%7C%20922ms%20%7C%20J80ms%20%7C%20Q76.9%20%7C%20Xray
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.222:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#05%20%7C%20VLESS%20%7C%20997ms%20%7C%20J207ms%20%7C%20Q72.6%20%7C%20Xray
+vless://43da38b6-16fa-47ee-a872-c225f6d7121c@38.59.242.66:443?encryption=none&security=tls&sni=senflarelink-node-6fsn9b.pages.dev&fp=chrome&type=ws&host=senflarelink-node-6fsn9b.pages.dev&path=%2F#06%20%7C%20VLESS%20%7C%201256ms%20%7C%20J55ms%20%7C%20Q69.6%20%7C%20Xray
+vless://d7111544-b755-5ee9-9e1e-97faf99bc6a0@82.40.62.137:8443?security=reality&encryption=none&pbk=CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl.illusion-vpn.ru&sid=52c92aac1925af3b#07%20%7C%20VLESS%20%7C%20731ms%20%7C%20J1937ms%20%7C%20Q62.9%20%7C%20Xray
+vless://70dbe40d-1974-49ab-a293-cf6063298321@80.66.79.158:443?encryption=none&security=reality&sni=90ac46t.msk1.safetunn.shop&fp=chrome&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&headerType=none#08%20%7C%20VLESS%20%7C%201126ms%20%7C%20J728ms%20%7C%20Q59.2%20%7C%20Xray
+vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@179.254.166.6:443?sni=voucherportal.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=firefox&security=tls#09%20%7C%20VLESS%20%7C%201090ms%20%7C%20J1579ms%20%7C%20Q54.6%20%7C%20Xray
